@@ -1,0 +1,11 @@
+[user]
+    name = Naigai001
+    email = males-askew-0q@icloud.com
+[core]
+    editor = vim
+    autocrlf = input
+[alias]
+    co = checkout
+    br = branch
+    st = status
+    lg = log --oneline --graph --all
